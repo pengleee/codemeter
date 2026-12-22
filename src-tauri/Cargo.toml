@@ -28,3 +28,8 @@ tokio = { version = "1", features = ["full"] }
 dirs = "6"
 chrono = "0.4"
 fs2 = "0.4"
+
+# tray-icon 0.21.3 plus the macOS 27 left-click fix from tauri-apps/tray-icon#365.
+# Remove once tauri depends on tray-icon >= 0.25.1.
+[patch.crates-io]
+tray-icon = { path = "vendor/tray-icon" }
